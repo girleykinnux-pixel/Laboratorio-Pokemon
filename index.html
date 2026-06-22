@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéStorage App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Ingresa tu lista de pokemons favoritos</h1>
+        
+        <!-- Buscador -->
+        <section class="search-section">
+            <input type="text" id="pokemon-input" placeholder="Escribe el nombre de un Pokémon...">
+            <button id="btn-search">Buscar</button>
+        </section>
+
+        <!-- Resultado de la búsqueda -->
+        <section id="search-result" class="result-card hidden">
+            <div id="pokemon-info">
+                <!-- Aquí se inyectará el nombre e imagen dinámicamente -->
+            </div>
+            <button id="btn-favorite" class="btn-fav">⭐ Añadir a Favoritos</button>
+        </section>
+
+        <hr>
+
+        <!-- Lista de Favoritos -->
+        <section class="favorites-section">
+            <h2>Mis Pokémon Favoritos</h2>
+            <div id="favoritos" class="favorites-grid">
+                <!-- Aquí se listarán los favoritos guardados -->
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
